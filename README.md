@@ -14,24 +14,34 @@
 
 ## Tech Stack
 
-- Angular 18
+- Angular 19
 - RxJS
 - Jasmine/Karma
 - Pino Logger
 
-## Setup
+## Install Dependencies
 
+```bash
 npm install
+```
 
+## Run Application
+
+```bash
 ng serve
+```
 
-## Run Test Cases
+## Run Unit Tests
 
+```bash
 ng test
+```
 
-## Build the project
+## Build Application
 
+```bash
 ng build
+```
 
 ## Folder Structure
 
