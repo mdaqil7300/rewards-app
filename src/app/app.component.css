@@ -1,0 +1,6 @@
+.filters-row {
+    display: flex;
+    align-items: end;
+    gap: 25px;
+    flex-wrap: wrap;
+}

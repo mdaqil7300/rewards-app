@@ -1,0 +1,41 @@
+<h2>Transactions</h2>
+
+<div *ngIf="transactions.length === 0">No transactions</div>
+
+<table *ngIf="transactions.length > 0">
+    <thead>
+        <tr>
+            <th>Transaction ID</th>
+            <th>Amount</th>
+            <th>Date</th>
+            <th>Reward Points</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr *ngFor="let transaction of paginatedTransactions">
+            <td>{{ transaction.transactionId }}</td>
+            <td>{{ transaction.amount }}</td>
+            <td>{{ transaction.date }}</td>
+            <td>{{ transaction.rewardPoints }}</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="pagination-container" *ngIf="transactions.length > 0">
+    <div class="records-info">
+        Showing {{ startRecord }} - {{ endRecord }} of {{ totalRecords }} records
+    </div>
+
+    <div class="pagination">
+        <button (click)="currentPage = currentPage - 1" [disabled]="currentPage === 1">
+            Prev
+        </button>
+
+        <span> Page {{ currentPage }} of {{ totalPages }} </span>
+
+        <button (click)="currentPage = currentPage + 1" [disabled]="currentPage >= totalPages">
+            Next
+        </button>
+    </div>
+</div>

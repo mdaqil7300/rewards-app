@@ -1,59 +1,152 @@
-# RewardsApp
+# Customer Rewards Application
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.25.
+## Features
 
-## Development server
+- Reward points calculation
+- Customer dropdown
+- Month/year filter
+- Pagination
+- Loading state
+- Error handling
+- Mock API simulation
+- Unit testing
+- Logging using pino
 
-To start a local development server, run:
+## Tech Stack
 
-```bash
+- Angular 18
+- RxJS
+- Jasmine/Karma
+- Pino Logger
+
+## Setup
+
+npm install
+
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## Run Test Cases
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
 ng test
-```
 
-## Running end-to-end tests
+## Build the project
 
-For end-to-end (e2e) testing, run:
+ng build
 
-```bash
-ng e2e
-```
+## Folder Structure
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## Folder Structure
 
-## Additional Resources
+src/app
+│
+├── components
+│ │
+│ ├── customer-list
+│ │ ├── customer-list.component.ts
+│ │ ├── customer-list.component.html
+│ │ └── customer-list.component.css
+│ │
+│ ├── filters
+│ │ ├── filters.component.ts
+│ │ ├── filters.component.html
+│ │ └── filters.component.css
+│ │
+│ ├── rewards-summary
+│ │ ├── rewards-summary.component.ts
+│ │ ├── rewards-summary.component.html
+│ │ └── rewards-summary.component.css
+│ │
+│ └── transaction-table
+│ ├── transaction-table.component.ts
+│ ├── transaction-table.component.html
+│ └── transaction-table.component.css
+│
+├── constants
+│ └── app.constants.ts
+│
+├── logger
+│ └── logger.ts
+│
+├── models
+│ └── transaction.model.ts
+│
+├── services
+│ └── reward.service.ts
+│
+├── utils
+│ ├── reward.utils.ts
+│ └── reward.utils.spec.ts
+│
+├── app.component.ts
+├── app.component.html
+├── app.component.css
+└── app.config.ts
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+public/data
+│
+└── transactions.json
+
+## Folder Explanation
+
+### components
+
+Contains reusable UI components like:
+
+- Customer dropdown
+- Filters
+- Rewards summary
+- Transaction table
+
+### services
+
+Contains business logic and API handling.
+
+- transaction.service.ts → fetches mock transaction data
+- reward.service.ts → calculates reward points
+
+### models
+
+Contains TypeScript interfaces/models used across the application.
+
+### utils
+
+Contains helper functions and unit test files.
+
+- reward.utils.ts → reward calculation logic
+- reward.utils.spec.ts → unit test cases
+
+### constants
+
+Contains reusable static constants like:
+
+- Months list
+- Years list
+
+### logger
+
+Contains pino logger configuration for application logging.
+
+### assets/data
+
+Contains mock JSON transaction dataset used for simulating API calls.
+
+## Reward Logic
+
+2 points for every dollar above 100
+
+1 point for every dollar between 50 and 100
+
+Example:
+120 = 90 points
+
+# Application Screenshots
+
+## Home Page
+
+![Home Page](./screenshots/home-page.png)
+
+---
+
+## Unit Test Success
+
+![Unit Test](./screenshots/unit-test.png)

@@ -1,0 +1,7 @@
+<h2>Reward Summary</h2>
+
+<div class="summary-item" *ngFor="let item of monthlyRewards | keyvalue">
+    <strong> {{ item.key }} </strong>: {{ item.value }} points
+</div>
+
+<div class="total-points">Total Reward Points: {{ totalPoints }}</div>

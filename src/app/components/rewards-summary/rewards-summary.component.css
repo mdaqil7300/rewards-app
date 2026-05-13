@@ -1,0 +1,16 @@
+.summary-item {
+    margin-bottom: 12px;
+    padding: 10px;
+    background-color: #f3f4f6;
+    border-radius: 6px;
+    width: 25%;
+}
+
+.total-points {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e5e7eb;
+    border-radius: 8px;
+    font-weight: bold;
+    width: 25%;
+}

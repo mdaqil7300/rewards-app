@@ -1,0 +1,19 @@
+/* h2 {
+    margin-bottom: 10px;
+}
+
+select {
+    margin-top: 10px;
+} */
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #444;
+}

@@ -1,0 +1,20 @@
+<!-- <h2>Select Customer</h2>
+
+<select [(ngModel)]="selectedCustomerId" (change)="onCustomerChange()">
+    <option value="0">All Customers</option>
+
+    <option *ngFor="let customer of customers" [value]="customer.customerId">
+        {{ customer.customerName }}
+    </option>
+</select> -->
+
+
+<div class="field-group">
+    <label> Customer </label>
+    <select [(ngModel)]="selectedCustomerId" (change)="onCustomerChange()">
+        <option value="0"> All Customers </option>
+        <option *ngFor="let customer of customers" [value]="customer.customerId">
+            {{ customer.customerName }}
+        </option>
+    </select>
+</div>
