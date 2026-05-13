@@ -37,6 +37,7 @@ ng build
 
 ## Folder Structure
 
+```txt
 src/app
 │
 ├── components
@@ -85,6 +86,7 @@ src/app
 public/data
 │
 └── transactions.json
+```
 
 ## Folder Explanation
 
@@ -138,6 +140,8 @@ Contains mock JSON transaction dataset used for simulating API calls.
 
 Example:
 120 = 90 points
+
+---
 
 # Application Screenshots
 
